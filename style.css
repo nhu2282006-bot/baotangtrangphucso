@@ -1,0 +1,19 @@
+:root{--ivory:#F8F5EE;--jade:#285D49;--lotus:#D9A4AE;--red:#9E292D;--gold:#B69B64;--ink:#292620}
+*{box-sizing:border-box}body{margin:0;background:var(--ivory);color:var(--ink);font:300 16px/1.7 'Be Vietnam Pro',sans-serif}
+h1,h2,h3,.logo{font-family:'Noto Serif',serif;font-weight:400;line-height:1.3}h1{font-size:clamp(2rem,5vw,3.4rem)}a{color:var(--jade)}
+header{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;padding:16px 5vw;border-bottom:1px solid var(--gold)}
+.logo{font-size:1.4rem;color:var(--red);text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:14px}nav a{text-decoration:none;color:var(--ink)}nav a[aria-current]{border-bottom:2px solid var(--red)}
+main{min-height:70vh}section{padding:56px 5vw}.jade{background:var(--jade);color:var(--ivory)}.jade a{color:var(--ivory)}
+.hero{min-height:78vh;display:grid;grid-template-columns:1.2fr 1fr;gap:5vw;align-items:center}.hero h1{font-size:clamp(3.5rem,11vw,9rem);color:var(--red);margin:0}
+.grid{display:grid;gap:32px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.two{display:grid;gap:40px;grid-template-columns:1fr 1fr}
+/* khung cửa võng */
+.ph{aspect-ratio:3/4;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;border-radius:50% 50% 0 0/22% 22% 0 0;background:var(--c,#e9e2d3);display:grid;place-items:center;text-align:center;padding:20px;overflow:hidden;position:relative;color:var(--ink);margin:6px}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s;cursor:zoom-in}.ph img.z{transform:scale(2);cursor:zoom-out}
+.spot{position:absolute;z-index:2;width:28px;height:28px;border-radius:50%;padding:0}
+.btn,button{display:inline-block;font:inherit;padding:9px 20px;border:1px solid var(--jade);background:none;color:inherit;cursor:pointer;text-decoration:none}.btn.red,.jade a.btn.red,button.red{background:var(--red);border-color:var(--red);color:#fff}
+input,select,textarea{font:inherit;width:100%;padding:10px;border:1px solid var(--gold);background:#fff}label{display:block;margin:12px 0}input[type=checkbox]{width:auto}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}.filters>*{width:auto;min-width:180px}
+iframe,model-viewer{width:100%;height:75vh;border:1px solid var(--gold)}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--gold);padding:8px;text-align:left}
+footer{padding:40px 5vw;background:var(--ink);color:var(--ivory)}
+@media(max-width:700px){.hero,.two{grid-template-columns:1fr}section{padding:40px 6vw}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
